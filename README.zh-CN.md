@@ -4,6 +4,11 @@
 
 [English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
 
+> [!TIP]
+> **[免费查看案例](EXAMPLES.md)**  
+> 模拟追问并对比复测分数  
+> **[查看 Fintech Hiring Manager Review Pro · $10.99](https://www.agensi.io/skills/fintech-hiring-manager-review-pro?utm_source=gh_careeros_1)**
+
 > 运营岗作品集有已核实的容量决策、重复图表和私密报告，怎么排序？
 
 Lead with the capacity case, merge the chart and exclude the private report.
