@@ -1,0 +1,26 @@
+[
+  {
+    "skill": "portfolio-builder",
+    "accept": "For an operations job, rank a verified capacity decision, a duplicate chart and a private report.",
+    "accept_zh": "运营岗作品集有已核实的容量决策、重复图表和私密报告，怎么排序？",
+    "expected": "Lead with the capacity case, merge the chart and exclude the private report.",
+    "boundary": "The capacity link now requires login.",
+    "boundary_expected": "Withhold the link and flag the public evidence gap.",
+    "reject": "A new title is approved for the CV and website only. The profile still has the old title. Plan the update.",
+    "reject_zh": "新职称仅获准更新简历和网站，社交档案仍是旧职称，如何同步？",
+    "route_instead": "career-os",
+    "sha256": "f5451a1489bb12d14ce4488f6b87a2790e28e7ab6a16445b7bda43a6ba04b1f5"
+  },
+  {
+    "skill": "career-os",
+    "accept": "A new title is approved for the CV and website only. The profile still has the old title. Plan the update.",
+    "accept_zh": "新职称仅获准更新简历和网站，社交档案仍是旧职称，如何同步？",
+    "expected": "Plan two scoped edits and record the profile as intentionally untouched.",
+    "boundary": "The site changed after review.",
+    "boundary_expected": "Pause that target for reconciliation and keep the independent CV change eligible.",
+    "reject": "For an operations job, rank a verified capacity decision, a duplicate chart and a private report.",
+    "reject_zh": "运营岗作品集有已核实的容量决策、重复图表和私密报告，怎么排序？",
+    "route_instead": "portfolio-builder",
+    "sha256": "2a89d043954b8f8005ca34c788d6cdc42bba6035b57cb87998459a343e3f5a96"
+  }
+]

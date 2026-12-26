@@ -1,2 +1,26 @@
-# career-os
-Agent skills to plan a professional portfolio and coordinate verified career updates across channels.
+# Career OS
+
+**Which evidence belongs on each career page?**
+
+[简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
+
+> For an operations job, rank a verified capacity decision, a duplicate chart and a private report.
+
+Lead with the capacity case, merge the chart and exclude the private report.
+
+## Pick a task
+
+| Skill | Try asking |
+|---|---|
+| [portfolio-builder](skills/portfolio-builder/SKILL.md) | For an operations job, rank a verified capacity decision, a duplicate chart and a private report. |
+| [career-os](skills/career-os/SKILL.md) | A new title is approved for the CV and website only. The profile still has the old title. Plan the update. |
+
+## Install one skill
+
+```sh
+npx skills add SebGuo/career-os --skill portfolio-builder
+```
+
+Replace the slug with any linked name. Alternatively, copy its folder into `.agents/skills/` and start a fresh session with redacted input. Run `python3 tests/check.py` to verify files. Grade agent responses separately.
+
+[Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)

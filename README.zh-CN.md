@@ -1,0 +1,26 @@
+# Career OS
+
+**每份求职材料应该展示哪些证据？**
+
+[English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
+
+> 运营岗作品集有已核实的容量决策、重复图表和私密报告，怎么排序？
+
+Lead with the capacity case, merge the chart and exclude the private report.
+
+## 选择一个任务
+
+| 技能 | 示例问题 |
+|---|---|
+| [portfolio-builder](skills/portfolio-builder/SKILL.md) | 运营岗作品集有已核实的容量决策、重复图表和私密报告，怎么排序？ |
+| [career-os](skills/career-os/SKILL.md) | 新职称仅获准更新简历和网站，社交档案仍是旧职称，如何同步？ |
+
+## 单独安装
+
+```sh
+npx skills add SebGuo/career-os --skill portfolio-builder
+```
+
+按上表替换技能名。也可将目标目录复制到项目的 `.agents/skills/`，在新会话中用脱敏数据测试。运行 `python3 tests/check.py` 检查文件，实际回答需单独评测。
+
+[Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
