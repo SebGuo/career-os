@@ -17,3 +17,8 @@ Lead with the capacity case, merge the chart and exclude the private report.
 Plan two scoped edits and record the profile as intentionally untouched.
 
 **Change one condition** — The site changed after review. Pause that target for reconciliation and keep the independent CV change eligible.
+
+> [!TIP]
+> **Need to repeat this with your own data?**  
+> Practise follow-ups and compare interview scores  
+> **[View Fintech Hiring Manager Review Pro · $10.99](https://www.agensi.io/skills/fintech-hiring-manager-review-pro?utm_source=gh_careeros_example_end)**
