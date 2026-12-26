@@ -5,6 +5,7 @@
 [简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
 
 > [!TIP]
+> **[Check resume percentages for free](https://sebguo.github.io/agent-skills/resume-metrics/?src=career)** · 4% to 8% means +4 points or +100% relative.  
 > **[Try the free example](EXAMPLES.md)**  
 > Practise follow-ups and compare interview scores  
 > **[View Fintech Hiring Manager Review Pro · $10.99](https://www.agensi.io/skills/fintech-hiring-manager-review-pro?utm_source=gh_careeros_0)**
