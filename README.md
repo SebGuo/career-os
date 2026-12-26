@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
 
+<a href="https://www.agensi.io/skills/crypto-to-fintech-translator?utm_source=github_icon"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/crypto-to-fintech-translator.png" alt="Crypto to Fintech Translator" title="Crypto to Fintech Translator"></a> <a href="https://sebguo.github.io/agent-skills/media/fintech-hiring-review-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/fintech-hiring-review-pro.png" alt="Fintech Hiring Manager Review Pro" title="Fintech Hiring Manager Review Pro"></a>
+
+**[Watch 30s demos ↗](https://sebguo.github.io/agent-skills/#demo-fintech-hiring-review-pro)**
+
 > [!TIP]
 > **[Check resume percentages for free](https://sebguo.github.io/agent-skills/resume-metrics/?src=career)** · 4% to 8% means +4 points or +100% relative.  
 > **[Try the free example](EXAMPLES.md)**  
