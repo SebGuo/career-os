@@ -4,6 +4,10 @@
 
 [English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
 
+<a href="https://www.agensi.io/skills/crypto-to-fintech-translator?utm_source=github_icon"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/crypto-to-fintech-translator.png" alt="Crypto to Fintech Translator" title="Crypto to Fintech Translator"></a> <a href="https://sebguo.github.io/agent-skills/media/fintech-hiring-review-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/fintech-hiring-review-pro.png" alt="Fintech Hiring Manager Review Pro" title="Fintech Hiring Manager Review Pro"></a>
+
+**[观看 30 秒演示 ↗](https://sebguo.github.io/agent-skills/#demo-fintech-hiring-review-pro)**
+
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 模拟追问并对比复测分数  
