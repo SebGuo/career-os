@@ -4,6 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
 
+> [!TIP]
+> **[Try the free example](EXAMPLES.md)**  
+> Practise follow-ups and compare interview scores  
+> **[View Fintech Hiring Manager Review Pro · $10.99](https://www.agensi.io/skills/fintech-hiring-manager-review-pro?utm_source=gh_careeros_0)**
+
 > For an operations job, rank a verified capacity decision, a duplicate chart and a private report.
 
 Lead with the capacity case, merge the chart and exclude the private report.
